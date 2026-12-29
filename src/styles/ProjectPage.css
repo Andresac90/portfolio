@@ -205,6 +205,12 @@
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
   transition: all 0.3s ease;
   background-color: #f5f5f5;
+  cursor: pointer;
+}
+
+.gallery-item:focus-visible {
+  outline: 3px solid #e74c3c;
+  outline-offset: 4px;
 }
 
 .gallery-item:hover {
@@ -223,11 +229,11 @@
 /* Mobile responsive */
 @media (max-width: 768px) {
   .project-page {
-    padding-top: 150px; /* INCREASED - more space for navbar */
+    padding-top: 150px;
   }
 
   .project-container {
-    padding: 0 1.5rem 2rem; /* No top padding */
+    padding: 0 1.5rem 2rem;
   }
 
   .back-button {
@@ -289,11 +295,11 @@
 
 @media (max-width: 480px) {
   .project-page {
-    padding-top: 140px; /* INCREASED - more space for navbar */
+    padding-top: 140px;
   }
 
   .project-container {
-    padding: 0 1rem 2rem; /* No top padding */
+    padding: 0 1rem 2rem;
   }
 
   .back-button {
@@ -325,19 +331,5 @@
   .project-link {
     padding: 0.75rem 1.5rem;
     font-size: 0.95rem;
-  }
-
-  .gallery-item {
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-    transition: all 0.3s ease;
-    background-color: #f5f5f5;
-    cursor: pointer; /* ADD THIS */
-  }
-
-  .gallery-item:hover {
-    transform: translateY(-5px) scale(1.02); /* UPDATED */
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
   }
 }

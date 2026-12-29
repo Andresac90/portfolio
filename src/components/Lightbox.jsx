@@ -41,7 +41,7 @@ function Lightbox({ images, initialIndex, onClose }) {
   const currentImage = images[currentIndex];
 
   return (
-    <div className="lightbox-overlay" onClick={onClose}>
+    <div className="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Gallery" onClick={onClose}>
       <button className="lightbox-close" onClick={onClose} aria-label="Close">
         ✕
       </button>
@@ -54,7 +54,7 @@ function Lightbox({ images, initialIndex, onClose }) {
         }}
         aria-label="Previous image"
       >
-        ◂ {/* CHANGED: Different arrow character */}
+        ◂
       </button>
 
       <div className="lightbox-content" onClick={(e) => e.stopPropagation()}>
@@ -87,7 +87,7 @@ function Lightbox({ images, initialIndex, onClose }) {
         }}
         aria-label="Next image"
       >
-        ▸ {/* CHANGED: Different arrow character */}
+        ▸
       </button>
     </div>
   );

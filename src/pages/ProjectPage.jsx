@@ -162,7 +162,16 @@ function ProjectPage({ project }) {
                 <div 
                   key={index} 
                   className="gallery-item"
+                  role="button"
+                  tabIndex={0}
+                  aria-label={`Open ${project.title} ${item.type} ${index + 1}`}
                   onClick={() => openLightbox(index)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      openLightbox(index);
+                    }
+                  }}
                 >
                   {item.type === 'video' ? (
                     <video 

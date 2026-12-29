@@ -1,6 +1,6 @@
 // src/App.jsx
 import React, { useState, useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route, Navigate, useNavigate, useParams, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useParams, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import HomePage from './pages/HomePage';
 import ProjectPage from './pages/ProjectPage';
@@ -10,7 +10,6 @@ import './App.css';
 function AppContent() {
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
-  const navigate = useNavigate();
 
   const isProjectPage = location.pathname.includes('/project/');
 
@@ -41,24 +40,15 @@ function AppContent() {
     window.scrollTo(0, 0);
   }, [location.pathname, location.hash, location.key]);
 
-  const setCurrentView = (view) => {
-    if (view.type === 'home') {
-      navigate('/portfolio/');
-    } else if (view.type === 'project') {
-      navigate(`/portfolio/project/${view.projectId}`);
-    }
-  };
-
   return (
     <div className="app">
       <Navbar
         scrolled={scrolled}
         currentView={{ type: isProjectPage ? 'project' : 'home' }}
-        setCurrentView={setCurrentView}
       />
       <Routes>
-        <Route path="/portfolio/" element={<HomePage setCurrentView={setCurrentView} />} />
-        <Route path="/portfolio/project/:projectId" element={<ProjectPageWrapper setCurrentView={setCurrentView} />} />
+        <Route path="/portfolio/" element={<HomePage />} />
+        <Route path="/portfolio/project/:projectId" element={<ProjectPageWrapper />} />
         {/* Unknown URLs (typos, old links) go home instead of rendering a blank page */}
         <Route path="*" element={<Navigate to="/portfolio/" replace />} />
       </Routes>
@@ -66,18 +56,18 @@ function AppContent() {
   );
 }
 
-function ProjectPageWrapper({ setCurrentView }) {
+function ProjectPageWrapper() {
   const { projectId } = useParams();
 
   // Convert projectId from string to number for comparison
-  const project = projectsData.find(p => p.id === parseInt(projectId, 10));
+  const project = projectsData.find(p => p.id === Number(projectId));
 
   // Redirect declaratively: calling navigate() during render is unsafe in React.
   if (!project) {
     return <Navigate to="/portfolio/" replace />;
   }
 
-  return <ProjectPage project={project} setCurrentView={setCurrentView} />;
+  return <ProjectPage project={project} />;
 }
 
 function App() {

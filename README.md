@@ -2,7 +2,7 @@
 
 **Live site: https://andresac90.github.io/portfolio/**
 
-Personal portfolio of Andres Acevedo, a game developer based in Toronto, Canada. It showcases games and simulations built with Unreal Engine, Unity and Pico-8, with gameplay videos, screenshots and links to play them on [itch.io](https://andresac90.itch.io/).
+Personal portfolio of Andres Acevedo, a game developer based in Toronto, Canada. It showcases games and simulations built with Unreal Engine, Unity, Godot and Pico-8, with gameplay videos, screenshots and links to play them on [itch.io](https://andresac90.itch.io/).
 
 ## Built with
 
