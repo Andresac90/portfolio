@@ -5,7 +5,7 @@
     <title>Redirecting...</title>
     <script>
       // GitHub Pages 404 redirect hack for SPAs
-      sessionStorage.setItem('redirect', window.location.pathname + window.location.search);
+      sessionStorage.setItem('redirect', window.location.pathname + window.location.search + window.location.hash);
       window.location.replace('/portfolio/');
     </script>
   </head>
