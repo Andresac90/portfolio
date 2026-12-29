@@ -3,7 +3,7 @@ import '../styles/Footer.css';
 import linkedinIcon from '../assets/icons/InBug-Black.png';
 import githubIcon from '../assets/icons/github-mark.svg'; 
 import itchioIcon from '../assets/icons/itchio-logo-textless-black.svg';
-import resumePDF from '../assets/resume/Resume_Andres_Acevedo_Game_Dev_Level_Design.pdf'; 
+import resumePDF from '../assets/resume/Andres_Acevedo_Resume.pdf'; 
 
 function Footer() {
   const currentYear = new Date().getFullYear();

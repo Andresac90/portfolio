@@ -98,8 +98,8 @@ export const projectsData = [
     title: "Hyrax Defender",
     shortDescription: "An arcade rail shooter where you protect rock hyraxes from predators, solo or in local co-op. The same game runs in Unity and Godot, and the desktop version switches engines live.",
     fullDescription: "Rock hyraxes pop out of their rocks to forage, and predators want them. Ride the rail and tag eagles, snakes, big cats, elephants and hippos with harmless flash-pellets before they catch a hyrax. The same game runs in two engines on one shared C# core: in the desktop version, pressing Tab swaps between Unity and Godot in the middle of a run and carries on from the same moment.",
-    role: "Programmer & Designer",
-    tags: ["Unity", "Godot", "C#", "Game AI", "Co-op"],
+    role: "Game & Level Designer",
+    tags: ["Unity", "Godot", "C#", "Game AI", "Claude Code"],
     imageUrl: "/portfolio/assets/images/hyraxdefender-image.webp",
     videoUrl: "/portfolio/assets/videos/hyraxdefender-video.mp4",
     videoPreviewUrl: "/portfolio/assets/videos/hyraxdefender-preview.mp4",
@@ -111,6 +111,7 @@ export const projectsData = [
       "Local co-op, combo scoring, random rewards and three levels that unlock in order"
     ],
     achievements: [
+      "Planned the game design, level design and gameplay logic, and directed Claude Code to write the code",
       "Released on the web, with desktop builds for Windows and macOS",
       "Runs one shared C# game core in two different engines",
       "Developed with a 4-person team (Studio Awawas) at Centennial College"
@@ -158,10 +159,10 @@ export const projectsData = [
   {
     id: 13,
     title: "Black Flag Warriors",
-    shortDescription: "A musou-style pirate action game made with Unity. Worked on the player controller, combo combat and the large battles between allies and monsters.",
+    shortDescription: "A musou-style pirate action game made with Unity. Designed and directed the player controller, combo combat and the large battles between allies and monsters.",
     fullDescription: "Play as Zahim, carve through hordes of monsters with combo attacks, sail your ship between islands, and seal the portals to reclaim the island. Black Flag Warriors mixes large musou-style battles with ship combat across 9 missions.",
-    role: "Gameplay Programmer",
-    tags: ["Unity", "C#", "Hack and Slash", "Action"],
+    role: "Game & Level Designer",
+    tags: ["Unity", "C#", "Hack and Slash", "Claude Code"],
     imageUrl: "/portfolio/assets/images/blackflagwarriors-image.webp",
     videoUrl: "",
     features: [
@@ -172,8 +173,8 @@ export const projectsData = [
       "Bombs that shatter rock walls, and 9 missions across the island"
     ],
     achievements: [
-      "Programmed the character controller, combo combat and lock-on targeting",
-      "Developed the island-wide battle simulation, with levels of detail (LODs) to optimize the crowds",
+      "Planned the game design, level design and gameplay logic of my parts, and directed Claude Code to write the code",
+      "My parts include the character controller, combo combat, lock-on targeting and the island-wide battles",
       "Developed with a 5-person team (Studio 2 Warriors) for the Game Development Project course at Centennial College"
     ],
     links: {
