@@ -114,7 +114,7 @@ export const projectsData = [
       "Planned the game design, level design and gameplay logic, and directed Claude Code to write the code",
       "Released on the web, with desktop builds for Windows and macOS",
       "Runs one shared C# game core in two different engines",
-      "Developed with a 4-person team (Studio Awawas) at Centennial College"
+      "Developed with a 5-person team (Studio Awawas) at Centennial College"
     ],
     links: {
       itchio: "https://andresac90.itch.io/hyrax-defender"
